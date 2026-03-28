@@ -1,0 +1,127 @@
+body {
+  font-family: Courier, monospace;
+  letter-spacing: 0px;
+  background-color: #DBEAFE;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 700px;
+  margin: 10px auto;
+}
+
+@media (max-width: 500px) {
+  .container{
+    width: 400px;
+  }
+
+}
+@media (max-width: 760px) {
+  .container{
+    width: 600px;
+  }
+
+}
+
+.box {
+  background-color: white;
+  padding: 30px;
+  margin: 40px auto;
+  width: 80%;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+.movie  a {
+  display: block;
+  color: black;
+  text-align: center;
+  margin-bottom: -10px;
+}
+.centre {
+  display: block;
+  text-align: center;
+  margin-top: 30px;
+}
+
+h1, h2 {
+  color: blue;
+  text-align: center;
+  margin-top: 0;
+}
+
+p {
+  color: black;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: blue;
+}
+
+a:hover {
+  color: rgb(150, 210, 245)  ;
+  transition: color 0.3s ease;
+}
+
+.bouton {
+  background: #7D7DD4;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 6px;
+  display: block;
+  margin: 20px auto;
+  width: fit-content;
+  color: white;
+  
+}
+
+a.bouton:hover {
+  color: blue;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 0;
+}
+
+.list-inline li {
+  text-align: center;
+}
+
+.list-inline li a {
+  color: rgb(116, 192, 252);
+  font-size: 24px;
+}
+
+.list-inline li a:hover {
+  color: blue;
+  transition: color 0.3s ease;
+}
+.list-inline i {
+  font-size: 40px;
+}
+
+
+#image {
+  display: block;
+  margin: 10px auto;
+  width: 200px;
+  border: 3px solid black;
+  background: white;
+}
+
+.img-circle {
+  border-radius: 50%;
+}
+
+.shadowed {
+  box-shadow: 2px 2px 2px black;
+}
+
